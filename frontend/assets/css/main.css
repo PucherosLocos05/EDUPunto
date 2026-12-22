@@ -1,0 +1,9 @@
+.is_invalid {
+  border: 1px solid red !important;
+}
+
+.menu-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
